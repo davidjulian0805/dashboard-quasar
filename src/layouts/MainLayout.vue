@@ -17,6 +17,7 @@
           
           <q-scroll-area class="rail-scroll">
             <q-list class="rail-list">
+              
               <q-item
                 v-for="item in railItems"
                 :key="item.key"
@@ -29,6 +30,7 @@
 
               
                 <q-item-section class="rail-item-section">
+                  <!--Parent prop-->
                   <q-icon :name="item.icon" class="rail-icon" />
                   <div class="rail-label">{{ item.label }}</div>
                 </q-item-section>
@@ -251,7 +253,7 @@ const drawerWidth = computed(() => {
   return panelOpen.value ? 280 : railConfig.width
 })
 
-// Rail Navigation Items
+// parent items for the sidebar
 const railItems = [
   { 
     key: 'dashboard', 
@@ -265,7 +267,7 @@ const railItems = [
     key: 'task', 
     icon: 'check_circle', 
     label: 'Tasks',
-    route: 'tasks',
+    route: '/tasks',
     closeDrawer: false, // Keep drawer open
     showPanel: false
   },
@@ -281,6 +283,7 @@ const railItems = [
     key: 'assets', 
     icon: 'folder', 
     label: 'Assets',
+    route: '/assets',
     closeDrawer: false, // Keep drawer open
     showPanel: false
   },
@@ -288,6 +291,7 @@ const railItems = [
     key: 'calendar', 
     icon: 'event', 
     label: 'Calendar',
+    route: '/calendar',
     closeDrawer: false, // Keep drawer open
     showPanel: false
   },

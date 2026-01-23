@@ -1,4 +1,5 @@
 <template>
+  <!--Child prop-->
   <q-item clickable tag="a" target="_blank" :href="props.link">
     <q-item-section v-if="props.icon" avatar>
       <q-icon :name="props.icon" />
@@ -9,6 +10,7 @@
       <q-item-label caption>{{ props.caption }}</q-item-label>
     </q-item-section>
   </q-item>
+  
 </template>
 
 <script setup>

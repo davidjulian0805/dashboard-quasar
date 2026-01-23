@@ -79,6 +79,7 @@
             <q-btn flat dense round icon="delete" size="sm" />
           </q-td>
         </template>
+        
       </q-table>
       <q-card-section class="row items-center justify-end">
         <div class="text-caption text-grey-7">
